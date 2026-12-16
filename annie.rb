@@ -5,21 +5,21 @@
 class Annie < Formula
   desc "AI-powered infrastructure observability CLI"
   homepage "https://anyshift.io"
-  version "0.9.48"
+  version "0.9.49"
   license "Proprietary"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://annie-cli.anyshift.io/releases/0.9.48/annie-0.9.48-darwin-amd64.tar.gz"
-      sha256 "d0ee3bdaa3b3d2dedc6be73c50dc507d23e9f67a0b7a259f25208fbca5c00e43"
+      url "https://annie-cli.anyshift.io/releases/0.9.49/annie-0.9.49-darwin-amd64.tar.gz"
+      sha256 "4b51adb01f8100b1892ebea56c96fcd2eb182544199980f8cbd209aa0d5de784"
 
       define_method(:install) do
         bin.install "annie"
       end
     end
     if Hardware::CPU.arm?
-      url "https://annie-cli.anyshift.io/releases/0.9.48/annie-0.9.48-darwin-arm64.tar.gz"
-      sha256 "f1f40a0f605a799b90c283e9ac64478399ea72d052b6f4097c10773f6c38723b"
+      url "https://annie-cli.anyshift.io/releases/0.9.49/annie-0.9.49-darwin-arm64.tar.gz"
+      sha256 "a2ca8db02354adb1e6fa24a4a84a95797c80e10399ffadc972fa145c3879b59c"
 
       define_method(:install) do
         bin.install "annie"
@@ -29,15 +29,15 @@ class Annie < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://annie-cli.anyshift.io/releases/0.9.48/annie-0.9.48-linux-amd64.tar.gz"
-      sha256 "d2dd934177705c9cfc07c94694150708b9a14576f6c5da2bdc31addfaeac70fd"
+      url "https://annie-cli.anyshift.io/releases/0.9.49/annie-0.9.49-linux-amd64.tar.gz"
+      sha256 "b159bc9de5ffa11cfc3a604e49fefccd22076d64127eca2481f070887a852f5a"
       define_method(:install) do
         bin.install "annie"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://annie-cli.anyshift.io/releases/0.9.48/annie-0.9.48-linux-arm64.tar.gz"
-      sha256 "59c6e190c8150887e086282bcd22677a597e09b24c9e05f70abbadae34768535"
+      url "https://annie-cli.anyshift.io/releases/0.9.49/annie-0.9.49-linux-arm64.tar.gz"
+      sha256 "01762ca0d356bccda28c4a19bb89f132c6f3fb5b52de5c085aedfde335888d9d"
       define_method(:install) do
         bin.install "annie"
       end
